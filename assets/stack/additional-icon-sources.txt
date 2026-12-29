@@ -1,0 +1,8 @@
+intune: https://github.com/homarr-labs/dashboard-icons/blob/HEAD/svg/microsoft-intune.svg
+sophos: https://github.com/homarr-labs/dashboard-icons/blob/HEAD/svg/sophos.svg
+microsoft-365: https://github.com/DamoBird365/microsoft-cloud-icons/blob/HEAD/icons/microsoft-365/microsoft-365.svg
+entra-id: https://github.com/DamoBird365/microsoft-cloud-icons/blob/HEAD/icons/entra/entra-id.svg
+ssh: https://github.com/devicons/devicon/blob/HEAD/icons/ssh/ssh-original.svg
+gns3: https://github.com/GNS3/gns3-gui/blob/HEAD/resources/images/gns3_icon_128x128.png
+hyper-v: https://github.com/devicons/devicon/blob/HEAD/icons/hyperv/hyperv-original.svg
+Third-party trademarks are used solely to identify technologies, without implication of affiliation.
